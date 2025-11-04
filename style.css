@@ -1,0 +1,12 @@
+#user {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid black;
+    width: 250px;
+    font-family: Arial, sans-serif;
+}
+
+img {
+    width: 150px;
+    border-radius: 10px;
+}
